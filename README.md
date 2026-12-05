@@ -13,8 +13,6 @@
 
 ## 최악 조건 스트레스 비교
 
-![Worst-Case Stress Test Comparison](worst_case_convergence_visual.png)
-
 - **하늘색 굵은 곡선 (`natural_conv`):** 최대 스트레스 조건에서도 초과스텝 `0` 및 기준선(`2.14` 부근) 수렴 거동을 유지합니다.
 - **비교 대상 (`threshold`, `moving_avg`, `grad_p`):** 충격 구간 과민 반응, 추종 지연, 후반부 진동 잔류 등 스트레스에 따른 흔들림이 나타납니다.
 
