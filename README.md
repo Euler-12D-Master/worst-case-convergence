@@ -1,4 +1,5 @@
 # Worst-Case Convergence Simulator
+![Worst-Case Stress Test Comparison](Worst-Case%20Stress%20Test%20Comparison%20.png)
 
 최악의 흔들림(파도·노이즈·충격 최대 조건)이 들어왔을 때, 과민 반응이나 출렁임 없이 **평온한 수렴 상태를 유지하는 거동**을 비교해 보여 주는 시뮬레이션 결과물입니다.
 
