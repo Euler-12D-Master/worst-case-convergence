@@ -25,7 +25,6 @@ Designed for environments where values or waveforms spike and fluctuate abruptly
 
 > **Note:** These results illustrate convergence behavior under stress conditions; internal core design and underlying mechanisms are not included in this public release.
 
-
 ---
 
 ## Pattern 01: Peak Shaving & Baseline Convergence
@@ -33,6 +32,22 @@ Designed for environments where values or waveforms spike and fluctuate abruptly
 * **Summary:** Detects early load precursors, intervenes before saturation, shaves the spike (`4.17` → `2.50`), and converges back to baseline (`2.14`) under noisy/wave conditions.
 * **Key Metrics:** Peak reduction from `4.17` to `2.50`, stabilizing around `2.14` after burst/noise disturbance.
 * **Applies To:** Load spikes, burst traffic/wave handling, early intervention (`Precursor`), `Peak Shaving` / `Spike Mitigation`, and system `Resilience`.
+
+---
+
+## Pattern 02: Early Precursor & Bounded Convergence (~2.14)
+
+* **Summary:** Captures early drift/precursor signals before overload escalates and settles cleanly around baseline `2.14` under max wave, noise, and shock stress without excess steps or late oscillation.
+* **Key Behavior:** Zero excess steps under peak stress, holding stability around `2.14` while baselines swing or lag.
+* **Applies To:** Early warning (`Precursor`), stress testing (`Chaos` / `Burst`), `Convergence` / `Stability`, and fault containment.
+
+---
+
+## Pattern 03: Stress & Oscillation Containment
+
+* **Summary:** Contrasts steady convergence against baseline modes (`threshold`, `moving_avg`, `grad_p`) that overreact to shocks, lag behind tracking, or retain late-stage oscillation under maximum wave, noise, and shock stress.
+* **Key Behavior:** Maintains smooth settling without wild swings or lingering oscillation near the end of the run.
+* **Applies To:** Stress testing, shock/noise tolerance, oscillation control, and comparative stability.
 
 ---
 
@@ -67,3 +82,19 @@ Designed for environments where values or waveforms spike and fluctuate abruptly
 * **요약:** 초기 부하 전조를 포착해 한계 도달 전에 개입하고, 스파이크(`4.17` → `2.50`)를 억제한 뒤 노이즈·파도 구간 이후 기준선(`2.14`)으로 수렴시키는 흐름.
 * **핵심 수치:** 피크 `4.17` → `2.50` 억제, 폭주/노이즈 구간 이후 `2.14` 부근 수렴.
 * **적용 대상:** 부하 피크, 폭주 트래픽/파도 대응, 전조 감지(`Precursor`), 피크 쉐이빙(`Peak Shaving` / `Spike Mitigation`), 시스템 복원력(`Resilience`).
+
+---
+
+## 패턴 02: 조기 전조 포착 & 기준선(~2.14) 수렴
+
+* **요약:** 과부하가 심해지기 전 초기 전조 신호를 포착하고, 최대 파도·노이즈·쇼크 스트레스에서도 초과 스텝이나 막판 진동 없이 기준선(`2.14`) 부근으로 안정 수렴.
+* **핵심 동작:** 극한 스트레스 구간에서도 불필요한 요동·지연 없이 `2.14` 선으로 수렴하며 기준선 비교군 대비 안정적인 궤적 유지.
+* **적용 대상:** 전조 감지(`Precursor`), 스트레스 테스트(`Chaos` / `Burst`), 기준선 수렴(`Convergence` / `Stability`), 장애 억제.
+
+---
+
+## 패턴 03: 스트레스 요동·잔여 진동 억제
+
+* **요약:** 최대 파도·노이즈·쇼크 스트레스에서 충격 과반응, 추적 지연, 막판 진동이 나타나는 기준선 비교군(`threshold`, `moving_avg`, `grad_p`)과 달리 흔들림 없이 안정적으로 수렴.
+* **핵심 동작:** 끝 구간까지 요동이나 잔여 진동을 남기지 않고 차분한 궤적으로 안착.
+* **적용 대상:** 스트레스 테스트, 충격/노이즈 내성, 진동 억제, 비교 안정성.
