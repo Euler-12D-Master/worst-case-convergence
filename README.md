@@ -25,6 +25,15 @@ Designed for environments where values or waveforms spike and fluctuate abruptly
 
 > **Note:** These results illustrate convergence behavior under stress conditions; internal core design and underlying mechanisms are not included in this public release.
 
+
+---
+
+## Pattern 01: Peak Shaving & Baseline Convergence
+
+* **Summary:** Detects early load precursors, intervenes before saturation, shaves the spike (`4.17` → `2.50`), and converges back to baseline (`2.14`) under noisy/wave conditions.
+* **Key Metrics:** Peak reduction from `4.17` to `2.50`, stabilizing around `2.14` after burst/noise disturbance.
+* **Applies To:** Load spikes, burst traffic/wave handling, early intervention (`Precursor`), `Peak Shaving` / `Spike Mitigation`, and system `Resilience`.
+
 ---
 
 # 최악 조건 수렴 비교 (`natural_conv`)
@@ -50,3 +59,11 @@ Designed for environments where values or waveforms spike and fluctuate abruptly
 - **기준선 및 요약 기록:** 시나리오별 관측 지표와 요약 문서
 
 > **참고:** 본 자료는 스트레스 조건에서의 수렴 거동을 보여 주기 위한 시뮬레이션 및 비교 결과이며, 내부 핵심 설계 및 세부 메커니즘은 공개 범위에 포함하지 않습니다.
+
+---
+
+## 패턴 01: 피크 쉐이빙 & 기준선 수렴
+
+* **요약:** 초기 부하 전조를 포착해 한계 도달 전에 개입하고, 스파이크(`4.17` → `2.50`)를 억제한 뒤 노이즈·파도 구간 이후 기준선(`2.14`)으로 수렴시키는 흐름.
+* **핵심 수치:** 피크 `4.17` → `2.50` 억제, 폭주/노이즈 구간 이후 `2.14` 부근 수렴.
+* **적용 대상:** 부하 피크, 폭주 트래픽/파도 대응, 전조 감지(`Precursor`), 피크 쉐이빙(`Peak Shaving` / `Spike Mitigation`), 시스템 복원력(`Resilience`).
