@@ -48,7 +48,11 @@ Designed for environments where values or waveforms spike and fluctuate abruptly
 * **Summary:** Contrasts steady convergence against baseline modes (`threshold`, `moving_avg`, `grad_p`) that overreact to shocks, lag behind tracking, or retain late-stage oscillation under maximum wave, noise, and shock stress.
 * **Key Behavior:** Maintains smooth settling without wild swings or lingering oscillation near the end of the run.
 * **Applies To:** Stress testing, shock/noise tolerance, oscillation control, and comparative stability.
+  
 
+### Adapter / Convergence Test Script
+- Added a lightweight test script (`2.14` baseline, `2.50` cap, `4.17` spike scenario) with customizable slot/status labels to run quick convergence checks.
+- Input/output labels and sample streams can be swapped as needed for testing.
 ---
 
 # 최악 조건 수렴 비교 (`natural_conv`)
@@ -98,3 +102,8 @@ Designed for environments where values or waveforms spike and fluctuate abruptly
 * **요약:** 최대 파도·노이즈·쇼크 스트레스에서 충격 과반응, 추적 지연, 막판 진동이 나타나는 기준선 비교군(`threshold`, `moving_avg`, `grad_p`)과 달리 흔들림 없이 안정적으로 수렴.
 * **핵심 동작:** 끝 구간까지 요동이나 잔여 진동을 남기지 않고 차분한 궤적으로 안착.
 * **적용 대상:** 스트레스 테스트, 충격/노이즈 내성, 진동 억제, 비교 안정성.
+
+
+### 어댑터 / 수렴 테스트 스크립트
+- 기준선 `2.14`, 억제선 `2.50`, 스파이크 `4.17` 흐름을 빠르게 돌려보는 가벼운 테스트 코드를 추가함.
+- 입출력 이름표와 상태 문구, 입력 숫자 흐름은 테스트 목적에 맞게 바꿔 쓸 수 있게 열어둠.
